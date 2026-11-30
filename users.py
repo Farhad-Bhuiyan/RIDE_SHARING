@@ -46,7 +46,7 @@ class Driver(User):
         print(f"Driver name: {self.name}")
         
     def accept_ride(self, ride):
-        pass
+        ride.set_driver(self)
     
     
         
